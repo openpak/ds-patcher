@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/openpak/.github/main/profile/brand/openpak-icon-512.png" width="72" height="72" alt="">
+
 # DS Patcher
 
 OpenPak's DS Patcher.
