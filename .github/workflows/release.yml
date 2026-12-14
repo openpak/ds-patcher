@@ -13,13 +13,13 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    container: devkitpro/devkitarm:latest
+    container: devkitpro/devkitarm:latest@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - run: apt-get update -qq && apt-get install -y -qq g++ python3 >/dev/null && nds/tests/run.sh
       - run: make -C nds APP_VERSION=${GITHUB_REF_NAME#v}
       - run: mkdir -p out && cp nds/OpenPak-DS-Patcher.nds out/
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: openpak-ds-patcher
           path: out/*
